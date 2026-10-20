@@ -11,6 +11,8 @@ __v0_jsx-dev-runtime.ts
 .env
 .env.*
 .env*.local
+!.env.example
+!backend/.env.example
 
 # Python & Virtualenv
 __pycache__/
