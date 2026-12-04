@@ -154,12 +154,6 @@ Built as a project exploring Agentic AI and autonomous business workflow automat
 
 
 
-\### Tasks Management
-
-!\[Tasks](public/images/tasks.png)
-
-
-
 \### Human Approval
 
 !\[Approvals](public/images/approvals.png)
