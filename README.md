@@ -138,3 +138,35 @@ Shree L. R. Tiwari College of Engineering
 
 Built as a project exploring Agentic AI and autonomous business workflow automation.
 
+\## Application Screenshots
+
+
+
+\### Dashboard
+
+!\[BizFlow AI Dashboard](public/images/dashboard.png)
+
+
+
+\### Create Task
+
+!\[Create Task](public/images/create-task.png)
+
+
+
+\### Tasks Management
+
+!\[Tasks](public/images/tasks.png)
+
+
+
+\### Human Approval
+
+!\[Approvals](public/images/approvals.png)
+
+
+
+\### Audit Logs
+
+!\[Audit Logs](public/images/audit-logs.png)
+
