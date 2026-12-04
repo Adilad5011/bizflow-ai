@@ -1,29 +1,38 @@
-# v0 sandbox internal files
-__v0_runtime_loader.js
-__v0_devtools.tsx
-__v0_jsx-dev-runtime.ts
-.snowflake/
-.design-cache/
-.v0-trash/
-.vercel/
-
 # Environment variables
 .env
 .env.*
-.env*.local
 !.env.example
-!backend/.env.example
+!.env.*.example
 
-# Python & Virtualenv
+# Node.js
+node_modules/
+.next/
+out/
+dist/
+
+# Python
 __pycache__/
 *.py[cod]
-*$py.class
-backend/.venv/
+.pytest_cache/
 .venv/
 venv/
-.pytest_cache/
 
-# Common ignores
-node_modules
-.next/
+# Build files
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+
+# OS
 .DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Duplicate nested project
+/biz-flow-ai-ui-prototype/
+
+# Demo video
+*.mp4
